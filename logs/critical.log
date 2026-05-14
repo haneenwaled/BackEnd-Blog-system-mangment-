@@ -1,0 +1,568 @@
+2026-05-05 20:13:33 | CRITICAL | app | CRITICAL | system crash on POST /auth/register
+2026-05-06 16:33:35 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 16:34:16 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 16:51:43 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 17:34:12 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 17:35:44 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 17:37:19 | CRITICAL | db | UNEXPECTED ERROR | 3 validation errors:
+  {'type': 'missing', 'loc': ('response', 0, 'email'), 'msg': 'Field required', 'input': {'id': 5, 'username': 'admin_user', 'role': 'admin'}}
+  {'type': 'missing', 'loc': ('response', 1, 'email'), 'msg': 'Field required', 'input': {'id': 6, 'username': 'author_user', 'role': 'author'}}
+  {'type': 'missing', 'loc': ('response', 2, 'email'), 'msg': 'Field required', 'input': {'id': 7, 'username': 'reader_user', 'role': 'reader'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 20, in get_all_users
+    GET /users/
+2026-05-06 17:37:19 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-06 18:40:19 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 18:40:41 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 18:41:31 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'list_type', 'loc': ('response',), 'msg': 'Input should be a valid list', 'input': {'source': 'db', 'elapsed_ms': 2063.31, 'count': 3, 'items': [{'id': 5, 'username': 'admin_user', 'email': 'admin@test.com', 'role': 'admin'}, {'id': 6, 'username': 'author_user', 'email': 'author@test.com', 'role': 'author'}, {'id': 7, 'username': 'reader_user', 'email': 'reader@test.com', 'role': 'reader'}]}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 27, in get_all_users
+    GET /users/
+2026-05-06 18:41:31 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-06 18:41:35 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'list_type', 'loc': ('response',), 'msg': 'Input should be a valid list', 'input': {'source': 'cache', 'elapsed_ms': 1.0, 'count': 3, 'items': [{'id': 5, 'username': 'admin_user', 'email': 'admin@test.com', 'role': 'admin'}, {'id': 6, 'username': 'author_user', 'email': 'author@test.com', 'role': 'author'}, {'id': 7, 'username': 'reader_user', 'email': 'reader@test.com', 'role': 'reader'}]}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 27, in get_all_users
+    GET /users/
+2026-05-06 18:41:35 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-06 18:49:56 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'list_type', 'loc': ('response',), 'msg': 'Input should be a valid list', 'input': {'source': 'cache', 'elapsed_ms': 0.0, 'count': 3, 'items': [UserOut(id=5, username='admin_user', email='admin@test.com', role='admin'), UserOut(id=6, username='author_user', email='author@test.com', role='author'), UserOut(id=7, username='reader_user', email='reader@test.com', role='reader')]}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 27, in get_all_users
+    GET /users/
+2026-05-06 18:49:56 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-06 18:50:02 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'list_type', 'loc': ('response',), 'msg': 'Input should be a valid list', 'input': {'source': 'cache', 'elapsed_ms': 1.0, 'count': 3, 'items': [UserOut(id=5, username='admin_user', email='admin@test.com', role='admin'), UserOut(id=6, username='author_user', email='author@test.com', role='author'), UserOut(id=7, username='reader_user', email='reader@test.com', role='reader')]}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 27, in get_all_users
+    GET /users/
+2026-05-06 18:50:02 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-06 18:55:29 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-06 19:08:57 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-06 19:09:29 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-06 19:10:25 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'try cache', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 145, in create_post
+    POST /posts/
+2026-05-06 19:10:41 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'try cache', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 145, in create_post
+    POST /posts/
+2026-05-06 19:26:08 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 19:26:14 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 19:27:28 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 19:41:56 | CRITICAL | app | CRITICAL | system crash on GET /users/6
+2026-05-06 19:42:03 | CRITICAL | app | CRITICAL | system crash on GET /users/6
+2026-05-06 19:43:10 | CRITICAL | app | CRITICAL | system crash on GET /users/6
+2026-05-06 19:43:15 | CRITICAL | app | CRITICAL | system crash on GET /users/5
+2026-05-06 19:44:35 | CRITICAL | app | CRITICAL | system crash on GET /users/6
+2026-05-06 20:00:02 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:01:02 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:03:16 | CRITICAL | db | UNEXPECTED ERROR | 400: Invalid role. Must be one of: ['admin', 'author', 'reader']
+2026-05-06 20:03:33 | CRITICAL | db | UNEXPECTED ERROR | 3 validation errors:
+  {'type': 'missing', 'loc': ('response', 'username'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'email'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'role'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 157, in update_user_role
+    PUT /users/{user_id}/role
+2026-05-06 20:03:33 | CRITICAL | app | CRITICAL | system crash on PUT /users/7/role
+2026-05-06 20:04:03 | CRITICAL | db | UNEXPECTED ERROR | 3 validation errors:
+  {'type': 'missing', 'loc': ('response', 'username'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'email'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'role'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 157, in update_user_role
+    PUT /users/{user_id}/role
+2026-05-06 20:04:03 | CRITICAL | app | CRITICAL | system crash on PUT /users/7/role
+2026-05-06 20:04:16 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-06 20:04:27 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-06 20:05:20 | CRITICAL | db | UNEXPECTED ERROR | 3 validation errors:
+  {'type': 'missing', 'loc': ('response', 'username'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'email'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+  {'type': 'missing', 'loc': ('response', 'role'), 'msg': 'Field required', 'input': {'message': 'Role updated', 'id': 7, 'cache_note': 'User cache cleared'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\users.py", line 157, in update_user_role
+    PUT /users/{user_id}/role
+2026-05-06 20:05:20 | CRITICAL | app | CRITICAL | system crash on PUT /users/7/role
+2026-05-06 20:34:48 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:34:52 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:35:28 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:35:40 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:35:56 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 20:36:43 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:36:52 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:36:58 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:37:38 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:37:40 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:37:50 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:41:14 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 20:46:19 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 21:00:04 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 21:07:52 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 21:08:08 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-06 21:09:42 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-06 21:09:46 | CRITICAL | db | UNEXPECTED ERROR | module 'urllib.response' has no attribute 'headers'
+2026-05-06 21:09:46 | CRITICAL | app | CRITICAL | system crash on GET /posts/
+2026-05-06 21:13:51 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-06 21:14:16 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 00:55:56 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 00:55:56 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 00:55:56 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 00:55:58 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 00:55:58 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 00:55:58 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 00:55:59 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 00:55:59 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 00:55:59 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 00:55:59 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:02:29 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 01:02:30 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:02:30 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:02:30 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:02:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:09:43 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:09:43 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:09:43 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:09:45 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:18:04 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 01:18:05 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:18:07 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 01:18:07 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:18:07 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 01:18:07 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:18:07 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 01:25:38 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:25:40 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 01:25:40 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:25:40 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 01:58:28 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 01:58:29 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:58:31 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 01:58:31 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:58:31 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 01:58:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 01:58:48 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 01:58:48 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 01:58:48 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 02:05:02 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 02:05:05 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:05:05 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 02:05:05 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 02:10:46 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:10:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 02:10:49 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:10:49 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 02:10:49 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 02:45:51 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:45:52 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 02:45:52 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:45:52 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:45:52 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 02:45:54 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:45:55 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:45:55 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 02:45:55 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 02:45:55 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 02:45:56 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 02:46:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 02:46:17 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:46:17 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 02:46:17 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 02:46:17 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 02:46:20 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:13:52 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 03:13:52 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:13:52 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:13:52 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 03:13:53 | CRITICAL | db | UNEXPECTED ERROR | 403: Only authors and admins can create posts
+2026-05-07 03:13:55 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:13:55 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:13:55 | CRITICAL | db | UNEXPECTED ERROR | 'NoneType' object has no attribute 'credentials'
+2026-05-07 03:13:55 | CRITICAL | app | CRITICAL | system crash on GET /users/
+2026-05-07 03:13:57 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 03:13:57 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'string_too_short', 'loc': ('body', 'title'), 'msg': 'String should have at least 3 characters', 'input': 'x', 'ctx': {'min_length': 3}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'y', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:13:57 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:13:58 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:24:14 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:24:14 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 03:24:14 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:24:14 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:24:14 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 03:24:15 | CRITICAL | db | UNEXPECTED ERROR | 403: Only authors and admins can create posts
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Missing token
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'string_too_short', 'loc': ('body', 'title'), 'msg': 'String should have at least 3 characters', 'input': 'x', 'ctx': {'min_length': 3}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'y', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:24:17 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:24:18 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:37:36 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:37:36 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 03:37:36 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:37:36 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:37:37 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 03:37:37 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:37 | CRITICAL | app | CRITICAL | system crash on POST /posts/
+2026-05-07 03:37:39 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:39 | CRITICAL | app | CRITICAL | system crash on POST /comments/posts/9999/comments
+2026-05-07 03:37:40 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:40 | CRITICAL | app | CRITICAL | system crash on POST /comments/posts/9999/comments
+2026-05-07 03:37:40 | CRITICAL | db | UNEXPECTED ERROR | 401: Missing token
+2026-05-07 03:37:40 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:40 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/1
+2026-05-07 03:37:41 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'string_too_short', 'loc': ('body', 'title'), 'msg': 'String should have at least 3 characters', 'input': 'x', 'ctx': {'min_length': 3}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'y', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:37:41 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:41 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/1
+2026-05-07 03:37:41 | CRITICAL | db | UNEXPECTED ERROR | 'dict' object has no attribute 'id'
+2026-05-07 03:37:41 | CRITICAL | app | CRITICAL | system crash on POST /posts/
+2026-05-07 03:37:42 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 03:51:57 | CRITICAL | db | UNEXPECTED ERROR | 403: Only authors and admins can create posts
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'string_too_short', 'loc': ('body', 'title'), 'msg': 'String should have at least 3 characters', 'input': 'x', 'ctx': {'min_length': 3}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'y', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 03:52:00 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 06:59:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 06:59:18 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 06:59:18 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 06:59:18 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 06:59:18 | CRITICAL | db | UNEXPECTED ERROR | 403: Only authors and admins can create posts
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'string_too_short', 'loc': ('body', 'title'), 'msg': 'String should have at least 3 characters', 'input': 'x', 'ctx': {'min_length': 3}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'y', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 06:59:21 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 06:59:22 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 06:59:55 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 06:59:56 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 06:59:56 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 06:59:56 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 06:59:56 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 06:59:58 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 06:59:58 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 06:59:58 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 06:59:59 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 06:59:59 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 07:00:16 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 07:00:16 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 07:00:16 | CRITICAL | db | UNEXPECTED ERROR | 400: Email already exists
+2026-05-07 07:00:16 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'missing', 'loc': ('body', 'password'), 'msg': 'Field required', 'input': {'username': 'test', 'email': 'test2@test.com'}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\auth.py", line 12, in register
+    POST /auth/register
+2026-05-07 07:00:18 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 07:00:18 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 07:00:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Not authenticated
+2026-05-07 07:00:18 | CRITICAL | db | UNEXPECTED ERROR | 403: Readers cannot delete posts
+2026-05-07 07:00:19 | CRITICAL | db | UNEXPECTED ERROR | 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'title'), 'msg': 'Field required', 'input': {'content': 'hello'}}
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'hello', 'ctx': {'min_length': 10}}
+
+  File "C:\Users\Renad Elzahaby\Desktop\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 07:06:07 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 07:11:52 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 07:12:03 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 16:52:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 16:52:51 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 16:53:13 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 16:53:44 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 16:53:47 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:04:26 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:05:58 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 17:13:07 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:15:20 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 17:16:03 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:16:25 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 17:18:16 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 17:18:37 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:22:07 | CRITICAL | db | UNEXPECTED ERROR | Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-05-07 17:22:07 | CRITICAL | app | CRITICAL | system crash on PUT /posts/4
+2026-05-07 17:22:37 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 17:23:46 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:25:37 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 17:31:16 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-07 17:32:29 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:41:28 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:53:59 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:00 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:01 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:01 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:03 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:04 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:54:51 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'l hate it', 'ctx': {'min_length': 10}}
+
+  File "D:\downloads\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 21:54:52 | CRITICAL | db | UNEXPECTED ERROR | 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'content'), 'msg': 'String should have at least 10 characters', 'input': 'l hate it', 'ctx': {'min_length': 10}}
+
+  File "D:\downloads\SAJA blog_System\app\routes\posts.py", line 146, in create_post
+    POST /posts/
+2026-05-07 21:55:10 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 21:56:09 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:12 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:13 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:13 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:17 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:56:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-07 21:57:02 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-07 21:57:17 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:57:20 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 21:57:45 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-07 22:19:44 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 22:19:57 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 22:19:57 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 22:58:44 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 22:58:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 23:01:12 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-07 23:02:24 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:02:31 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:02:38 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:02:45 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:02:50 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/11
+2026-05-07 23:03:02 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/7
+2026-05-07 23:03:13 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/9
+2026-05-07 23:03:18 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:03:43 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:03:57 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/9
+2026-05-07 23:04:08 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:04:13 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/7
+2026-05-07 23:04:37 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:05:30 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:06:22 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:06:30 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:06:33 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:07:45 | CRITICAL | db | UNEXPECTED ERROR | 404: Post not found
+2026-05-07 23:07:53 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:08:34 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/4
+2026-05-07 23:08:41 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:08:42 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:09:02 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/9
+2026-05-07 23:09:17 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/2
+2026-05-07 23:14:02 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/6
+2026-05-07 23:14:07 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/10
+2026-05-07 23:14:51 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:14:56 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:14:57 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:21:19 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-07 23:22:22 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/13
+2026-05-07 23:22:26 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/13
+2026-05-07 23:32:50 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:32:59 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:33:24 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:35:00 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/4
+2026-05-07 23:35:07 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-07 23:35:33 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-07 23:40:05 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/13
+2026-05-07 23:40:11 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-07 23:51:23 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-07 23:51:42 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-07 23:51:46 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 00:03:29 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 00:03:37 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-08 00:16:26 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/4
+2026-05-08 00:29:02 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-08 00:29:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-08 00:30:09 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 00:30:47 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 00:31:09 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-08 00:59:59 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-08 01:00:09 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 01:00:35 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 01:00:44 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 01:11:14 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-08 01:12:10 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/15
+2026-05-08 01:12:13 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/15
+2026-05-08 01:53:00 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/3
+2026-05-08 01:57:19 | CRITICAL | db | UNEXPECTED ERROR | 500: Internal Server Error
+2026-05-08 01:57:33 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 01:57:34 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 01:57:35 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 01:57:35 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 01:57:36 | CRITICAL | app | CRITICAL | system crash on DELETE /posts/5
+2026-05-08 02:46:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Invalid token
+2026-05-08 02:54:42 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-08 03:05:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:08:34 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-08 03:11:47 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-08 03:41:44 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-08 03:44:12 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:14 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:18 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:22 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:23 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:23 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:23 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:23 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:24 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:24 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:24 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:24 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:32 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:33 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:33 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:33 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:46 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:47 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:47 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:47 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:47 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:44:47 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-08 03:45:14 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-08 03:47:07 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-13 23:22:02 | CRITICAL | db | UNEXPECTED ERROR | 404: User not found
+2026-05-13 23:22:57 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:02 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:03 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:09 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:10 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:10 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:10 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:10 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:11 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:15 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:16 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:16 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:20 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:20 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:20 | CRITICAL | db | UNEXPECTED ERROR | 401: Wrong password
+2026-05-13 23:23:59 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
+2026-05-13 23:26:24 | CRITICAL | db | UNEXPECTED ERROR | 403: Admin access required
